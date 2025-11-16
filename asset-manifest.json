@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/react-master__netflix-clone/static/css/main.a5726705.css",
+    "main.js": "/react-master__netflix-clone/static/js/main.2c80bff0.js",
+    "static/js/453.c10d28cd.chunk.js": "/react-master__netflix-clone/static/js/453.c10d28cd.chunk.js",
+    "index.html": "/react-master__netflix-clone/index.html",
+    "main.a5726705.css.map": "/react-master__netflix-clone/static/css/main.a5726705.css.map",
+    "main.2c80bff0.js.map": "/react-master__netflix-clone/static/js/main.2c80bff0.js.map",
+    "453.c10d28cd.chunk.js.map": "/react-master__netflix-clone/static/js/453.c10d28cd.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a5726705.css",
+    "static/js/main.2c80bff0.js"
+  ]
+}
